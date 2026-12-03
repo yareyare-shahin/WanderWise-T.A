@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WanderWise - handpicked tour packages across India with simple itineraries and friendly planning.">
+  <title>WanderWise | Travel Agency</title>
+  <!-- Google Fonts: Bricolage Grotesque (headings) + Nunito Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito+Sans:wght@400;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Accessibility: lets keyboard users jump past the menu -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== HEADER & NAVIGATION ===== -->
+  <header class="site-header">
+    <a class="brand" href="#home">
+      <img src="images/logo.svg" alt="WanderWise logo" width="40" height="40">
+      <span>WanderWise</span>
+    </a>
+    <nav aria-label="Primary navigation">
+      <ul class="nav-links">
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#itinerary">Itinerary</a></li>
+        <li><a href="#why-us">Why us</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a class="btn btn-small" href="#inquiry">Plan my trip</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ===== HERO BANNER ===== -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h1>Travel smarter. Wander further.</h1>
+        <p>Handpicked tour packages across India, with clear prices and day-by-day plans.</p>
+        <a class="btn" href="#packages">See tour packages</a>
+      </div>
+    </section>
+
+    <!-- ===== TOUR PACKAGES (CSS Grid cards) ===== -->
+    <section class="section" id="packages">
+      <h2>Popular tour packages</h2>
+      <p class="section-intro">Prices are per person and include stay, breakfast and local transfers.</p>
+      <div class="card-grid">
+        <article class="card">
+          <img src="images/goa.svg" alt="Illustration of a sunny Goa beach with a palm tree" width="800" height="500">
+          <div class="card-body">
+            <h3>Goa Beach Escape</h3>
+            <p>Sunsets, seafood and slow mornings.</p>
+            <ul class="facts"><li>4 days</li><li>Beach</li><li>Family friendly</li></ul>
+            <p class="price">₹14,999</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/jaipur.svg" alt="Illustration of a pink Jaipur palace at sunset" width="800" height="500">
+          <div class="card-body">
+            <h3>Royal Jaipur</h3>
+            <p>Forts, bazaars and Rajasthani food.</p>
+            <ul class="facts"><li>3 days</li><li>Heritage</li><li>City tour</li></ul>
+            <p class="price">₹11,499</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/manali.svg" alt="Illustration of snowy Manali mountains" width="800" height="500">
+          <div class="card-body">
+            <h3>Manali Snow Trail</h3>
+            <p>Snow, cosy cafes and mountain views.</p>
+            <ul class="facts"><li>5 days</li><li>Mountains</li><li>Adventure</li></ul>
+            <p class="price">₹18,999</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/kerala.svg" alt="Illustration of a houseboat on the Kerala backwaters" width="800" height="500">
+          <div class="card-body">
+            <h3>Kerala Backwaters</h3>
+            <p>Houseboat stay and green, calm views.</p>
+            <ul class="facts"><li>4 days</li><li>Nature</li><li>Couples</li></ul>
+            <p class="price">₹16,499</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== ITINERARY (accordion using details/summary - no JavaScript) ===== -->
+    <section class="section alt" id="itinerary">
+      <h2>Sample itinerary: Goa Beach Escape</h2>
+      <p class="section-intro">Tap a day to see the plan.</p>
+      <div class="itinerary">
+        <details open>
+          <summary>Day 1: Arrival and Baga Beach</summary>
+          <p>Airport pickup, hotel check-in, a relaxed evening walk and dinner by the sea.</p>
+        </details>
+        <details>
+          <summary>Day 2: North Goa sightseeing</summary>
+          <p>Fort Aguada, Anjuna market and a sunset stop at Chapora.</p>
+        </details>
+        <details>
+          <summary>Day 3: South Goa and old churches</summary>
+          <p>Visit Old Goa churches, Palolem Beach and a local Goan lunch.</p>
+        </details>
+        <details>
+          <summary>Day 4: Free morning and departure</summary>
+          <p>Breakfast, last-minute shopping and a drop to the airport.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== WHY US (list + aside) ===== -->
+    <section class="section" id="why-us">
+      <div class="split">
+        <div>
+          <h2>Why travel with WanderWise?</h2>
+          <ul class="tick-list">
+            <li>No hidden costs: what you see is what you pay.</li>
+            <li>Local guides who know the best spots.</li>
+            <li>Free changes up to 7 days before your trip.</li>
+            <li>Help on call during your whole journey.</li>
+          </ul>
+        </div>
+        <aside class="aside-box" aria-label="Quick facts">
+          <h3>Our numbers</h3>
+          <p><strong>2,500+</strong> happy travellers</p>
+          <p><strong>40</strong> destinations</p>
+          <p><strong>4.8/5</strong> average rating</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===== REVIEWS ===== -->
+    <section class="section alt" id="reviews">
+      <h2>What travellers say</h2>
+      <div class="card-grid three">
+        <article class="review">
+          <p>"Everything was planned so well. We just enjoyed Jaipur."</p>
+          <footer>Riya S., Delhi</footer>
+        </article>
+        <article class="review">
+          <p>"The Manali trip was worth every rupee. Great guide!"</p>
+          <footer>Aman K., Chandigarh</footer>
+        </article>
+        <article class="review">
+          <p>"Easy booking and quick replies. Kerala was so peaceful."</p>
+          <footer>Neha P., Pune</footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== INQUIRY FORM ===== -->
+    <section class="section" id="inquiry">
+      <h2>Plan my trip</h2>
+      <p class="section-intro">Fill in the form and we will reply within 24 hours.</p>
+      <form class="inquiry-form" action="#" method="post">
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" placeholder="e.g. Priya Sharma" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="field">
+          <label for="package">Package</label>
+          <select id="package" name="package" required>
+            <option value="">Choose a package</option>
+            <option>Goa Beach Escape</option>
+            <option>Royal Jaipur</option>
+            <option>Manali Snow Trail</option>
+            <option>Kerala Backwaters</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="people">Number of travellers</label>
+          <input type="number" id="people" name="people" min="1" max="20" value="2" required>
+        </div>
+        <div class="field full">
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us your travel dates or special requests"></textarea>
+        </div>
+        <button class="btn" type="submit">Send inquiry</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <p class="footer-brand">WanderWise</p>
+    <ul class="footer-links">
+      <li><a href="mailto:hello@wanderwise.example">hello@wanderwise.example</a></li>
+      <li><a href="tel:+910000000000">+91 00000 00000</a></li>
+    </ul>
+    <ul class="social">
+      <li><a href="#" aria-label="WanderWise on Instagram"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg></a></li>
+      <li><a href="#" aria-label="WanderWise on Facebook"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v7h4v-7h3l1-4h-4V8z" fill="currentColor"/></svg></a></li>
+      <li><a href="#" aria-label="WanderWise on YouTube"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg></a></li>
+    </ul>
+    <p class="copy">&copy; 2026 WanderWise. Student capstone project.</p>
+  </footer>
+</body>
+</html>

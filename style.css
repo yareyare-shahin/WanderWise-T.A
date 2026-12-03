@@ -1,0 +1,137 @@
+/* ===== 1. VARIABLES (change colours/fonts here once, they update everywhere) ===== */
+:root {
+  --navy: #12263a;
+  --lagoon: #0b7a7c;      /* main brand colour */
+  --sun: #f2b134;         /* accent for buttons */
+  --mist: #eaf4f4;        /* light section background */
+  --white: #ffffff;
+  --text: #25384a;
+  --font-head: "Bricolage Grotesque", Arial, sans-serif;
+  --font-body: "Nunito Sans", Arial, sans-serif;
+  --space: 1rem;
+  --radius: 0.75rem;
+}
+
+/* ===== 2. RESET & BASE ===== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 100%; scroll-behavior: smooth; }
+body { font-family: var(--font-body); color: var(--text); line-height: 1.6; background: var(--white); }
+img { max-width: 100%; height: auto; display: block; }
+ul { list-style: none; }
+a { color: inherit; text-decoration: none; }
+h1, h2, h3 { font-family: var(--font-head); color: var(--navy); line-height: 1.2; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible,
+textarea:focus-visible, summary:focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; }
+
+.skip-link { position: absolute; left: 1rem; top: -4rem; background: var(--sun); color: var(--navy); padding: 0.5rem 1rem; z-index: 20; }
+.skip-link:focus { top: 1rem; }
+
+/* ===== 3. HEADER (Flexbox) ===== */
+.site-header {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 0.75rem 5%; background: var(--navy); position: sticky; top: 0; z-index: 10;
+}
+.brand { display: flex; align-items: center; gap: 0.6rem; color: var(--white); font: 800 1.4rem var(--font-head); }
+.nav-links { display: flex; align-items: center; gap: 1.5rem; color: var(--white); }
+.nav-links a { transition: all 0.25s ease; }
+.nav-links a:not(.btn):hover { color: var(--sun); }
+
+/* ===== 4. BUTTONS ===== */
+.btn {
+  display: inline-block; background: var(--sun); color: var(--navy); font-weight: 600;
+  padding: 0.8rem 1.6rem; border: 0; border-radius: 2rem; cursor: pointer; font-size: 1rem;
+  transition: all 0.25s ease;
+}
+.btn:hover { transform: translateY(-3px); box-shadow: 0 6px 14px rgba(0,0,0,0.25); }
+.btn-small { padding: 0.4rem 1rem; }
+
+/* ===== 5. HERO (includes one keyframe animation) ===== */
+.hero {
+  min-height: 75vh; display: flex; align-items: center; padding: 3rem 5%;
+  background: linear-gradient(90deg, rgba(18,38,58,0.85), rgba(18,38,58,0.2)), url("images/hero.svg") center/cover;
+}
+.hero-text { max-width: 36rem; color: var(--white); animation: slideIn 1s ease both; }
+.hero h1 { color: var(--white); font-size: 3.2rem; margin-bottom: 1rem; }
+.hero p { font-size: 1.2rem; margin-bottom: 1.5rem; }
+@keyframes slideIn { from { opacity: 0; transform: translateX(-40px); } to { opacity: 1; transform: none; } }
+
+/* ===== 6. SECTIONS ===== */
+.section { padding: 4rem 5%; }
+.section.alt { background: var(--mist); }
+.section h2 { font-size: 2.2rem; margin-bottom: 0.5rem; }
+.section-intro { margin-bottom: 2rem; max-width: 40rem; }
+
+/* ===== 7. CARD GRID (CSS Grid) ===== */
+.card-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+.card-grid.three { grid-template-columns: repeat(3, 1fr); }
+.card { background: var(--white); border-radius: var(--radius); overflow: hidden; box-shadow: 0 3px 12px rgba(18,38,58,0.12); transition: all 0.25s ease; }
+.card:hover { transform: translateY(-6px); box-shadow: 0 12px 24px rgba(18,38,58,0.2); }
+.card-body { padding: 1.2rem; }
+.card-body h3 { margin-bottom: 0.4rem; }
+.facts { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.8rem 0; }
+.facts li { background: var(--mist); color: var(--lagoon); font-size: 0.85rem; font-weight: 600; padding: 0.15rem 0.7rem; border-radius: 1rem; }
+.price { font: 800 1.4rem var(--font-head); color: var(--lagoon); }
+
+/* ===== 8. ITINERARY ACCORDION ===== */
+.itinerary { max-width: 45rem; display: grid; gap: 0.8rem; }
+.itinerary details { background: var(--white); border-radius: var(--radius); border-left: 5px solid var(--lagoon); padding: 1rem 1.2rem; }
+.itinerary summary { cursor: pointer; font-weight: 600; color: var(--navy); }
+.itinerary details p { margin-top: 0.6rem; }
+
+/* ===== 9. WHY US ===== */
+.split { display: flex; gap: 3rem; align-items: flex-start; }
+.split > div { flex: 2; }
+.tick-list { margin-top: 1rem; display: grid; gap: 0.7rem; }
+.tick-list li { padding-left: 1.8rem; position: relative; }
+.tick-list li::before { content: "✓"; position: absolute; left: 0; color: var(--lagoon); font-weight: 800; }
+.aside-box { flex: 1; background: var(--navy); color: var(--white); padding: 1.5rem; border-radius: var(--radius); }
+.aside-box h3 { color: var(--sun); margin-bottom: 0.8rem; }
+.aside-box strong { font-size: 1.5rem; }
+
+/* ===== 10. REVIEWS ===== */
+.review { background: var(--white); padding: 1.5rem; border-radius: var(--radius); border-top: 5px solid var(--sun); transition: all 0.25s ease; }
+.review:hover { transform: translateY(-4px); }
+.review footer { margin-top: 1rem; font-weight: 600; color: var(--lagoon); }
+
+/* ===== 11. FORM (Grid layout) ===== */
+.inquiry-form { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; max-width: 45rem; }
+.field { display: flex; flex-direction: column; gap: 0.3rem; }
+.field.full, .inquiry-form .btn { grid-column: 1 / -1; }
+.inquiry-form .btn { justify-self: start; }
+label { font-weight: 600; color: var(--navy); }
+input, select, textarea { font: inherit; padding: 0.7rem; border: 2px solid #b9c9d2; border-radius: 0.5rem; transition: all 0.25s ease; }
+input:hover, select:hover, textarea:hover { border-color: var(--lagoon); }
+
+/* ===== 12. FOOTER (Flexbox) ===== */
+.site-footer { background: var(--navy); color: var(--white); padding: 2rem 5%; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; }
+.footer-brand { font: 800 1.4rem var(--font-head); }
+.footer-links { display: flex; gap: 1.5rem; }
+.social { display: flex; gap: 1rem; }
+.footer-links a:hover, .social a:hover { color: var(--sun); }
+.copy { width: 100%; font-size: 0.9rem; opacity: 0.8; border-top: 1px solid rgba(255,255,255,0.2); padding-top: 1rem; }
+
+/* ===== 13. RESPONSIVE BREAKPOINTS ===== */
+/* Tablet and small laptops (up to 1024px): 2 columns */
+@media (max-width: 1024px) {
+  .card-grid { grid-template-columns: repeat(2, 1fr); }
+  .card-grid.three { grid-template-columns: repeat(2, 1fr); }
+}
+/* Tablet (up to 768px): single column, stacked header */
+@media (max-width: 768px) {
+  .site-header { flex-direction: column; gap: 0.6rem; position: static; }
+  .nav-links { flex-wrap: wrap; justify-content: center; gap: 1rem; }
+  .card-grid, .card-grid.three, .inquiry-form { grid-template-columns: 1fr; }
+  .split { flex-direction: column; gap: 1.5rem; }
+  .hero h1 { font-size: 2.4rem; }
+  .site-footer { flex-direction: column; text-align: center; }
+  .footer-links { flex-direction: column; gap: 0.3rem; }
+}
+/* Small phones (up to 480px) */
+@media (max-width: 480px) {
+  html { font-size: 90%; }
+  .section { padding: 3rem 1.2rem; }
+  .hero h1 { font-size: 2rem; }
+  .btn { width: 100%; text-align: center; }
+}
+/* Respect users who prefer no animation */
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
